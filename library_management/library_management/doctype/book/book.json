@@ -8,7 +8,8 @@
  "field_order": [
   "title",
   "isbn",
-  "status"
+  "status",
+  "authors"
  ],
  "fields": [
   {
@@ -29,12 +30,18 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "Available\nRented\nLost"
+  },
+  {
+   "fieldname": "authors",
+   "fieldtype": "Table",
+   "label": "Authors",
+   "options": "Author Detail"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-02-09 18:37:52.601030",
+ "modified": "2026-02-17 15:00:16.516806",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Book",
